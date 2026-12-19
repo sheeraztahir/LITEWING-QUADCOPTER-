@@ -1,2 +1,6 @@
 # LITEWING-QUADCOPTER-
-Mini size, lightweight and low-cost quadcopter 
+A mini palm size quadcopter controlled through smartphone using  Wi-Fi. It is built around an ESP32 DevKit V1, an MPU6050 sensor and four SMD MOSFETs driver stages drive 8520 coreless brushed motors on a lightweight 3D-printed frame. 
+
+WEBSITE LINK: https://sites.google.com/students.au.edu.pk/megacorpo/home
+
+Lite Wing is a small, inexpensive drone that can serve as a personal safety assistant for personal soldiers in remote areas. When troops are operating singly or in small groups they may not see hazards in front of them, be hard to find if injured, and lack a quick means of calling for assistance. The drone flies a few meters above and behind the soldier, maintaining a visual line of sight, and it is controlled using an onboard ESP32 controller with the help of a cell phone. It displays a real-time head over shoulder camera view, alerts the soldier to the presence of other objects nearby, communicates the soldier's location to the team when their distress signal is activated, and can automatically drop to the ground in case of loss of control link or if the battery power is depleted. The drone is unarmed and does not carry any payloads. It is a hobby grade platform so range, endurance, and tolerable wind are not expected to be very high; the first phase will be to get it to hover in a stable manner and to make sure it will be safe in case it falls out of control, before testing range and endurance in the field.
